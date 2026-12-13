@@ -4,7 +4,7 @@
 
 ## 最新版をインストールする
 
-**[MandalaCAD-Setup-0.16.39.exe をダウンロード](https://raw.githubusercontent.com/kanatashaji-ux/mandala-cad-releases/main/MandalaCAD-Setup-0.16.39.exe)**(Windows 10/11、64bit)
+**[MandalaCAD-Setup-0.16.40.exe をダウンロード](https://raw.githubusercontent.com/kanatashaji-ux/mandala-cad-releases/main/MandalaCAD-Setup-0.16.40.exe)**(Windows 10/11、64bit)
 
 1. ダウンロードした exe をダブルクリック(数十秒で入り、自動で起動します。管理者権限は不要)
 2. 「WindowsによってPCが保護されました」と出たら「詳細情報」→「実行」(社内制作のため署名がありません)
