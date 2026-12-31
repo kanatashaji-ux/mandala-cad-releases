@@ -4,7 +4,7 @@
 
 ## 最新版をインストールする
 
-**[MandalaCAD-Setup-0.17.53.exe をダウンロード](https://raw.githubusercontent.com/kanatashaji-ux/mandala-cad-releases/main/MandalaCAD-Setup-0.17.53.exe)**(Windows 10/11、64bit)
+**[MandalaCAD-Setup-0.17.54.exe をダウンロード](https://raw.githubusercontent.com/kanatashaji-ux/mandala-cad-releases/main/MandalaCAD-Setup-0.17.54.exe)**(Windows 10/11、64bit)
 
 > ## ⚠️ 必ず読んでください: 警告が2回出ます。中身の問題ではありません
 >
