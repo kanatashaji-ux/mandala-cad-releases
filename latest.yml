@@ -1,8 +1,8 @@
-version: 0.17.58
+version: 0.17.59
 files:
-  - url: MandalaCAD-Setup-0.17.58.exe
-    sha512: HpReiUVSK/XKWxzVn2qArfLvNW2WSL5BG10O43zWqLy9elevtv/LnctMa180gUhh0cMkPju2hlDDyn/rMQSnrw==
-    size: 83940976
-path: MandalaCAD-Setup-0.17.58.exe
-sha512: HpReiUVSK/XKWxzVn2qArfLvNW2WSL5BG10O43zWqLy9elevtv/LnctMa180gUhh0cMkPju2hlDDyn/rMQSnrw==
-releaseDate: '2026-12-31T18:19:24.801Z'
+  - url: MandalaCAD-Setup-0.17.59.exe
+    sha512: m34xw43EMl7C99VlrLwXAA0iiNlelkSIt9ZJBEMal+g0YD7n/li/BOWGBYQLQWIXr0RGgysVnsTQxLkEdox+BA==
+    size: 83942368
+path: MandalaCAD-Setup-0.17.59.exe
+sha512: m34xw43EMl7C99VlrLwXAA0iiNlelkSIt9ZJBEMal+g0YD7n/li/BOWGBYQLQWIXr0RGgysVnsTQxLkEdox+BA==
+releaseDate: '2026-12-31T18:38:32.631Z'
